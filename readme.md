@@ -190,7 +190,15 @@ found in the `libtools` directory.
 * tinymt32: a pseudo-random generator (only used for debug/test)
 
 ## 7. Changelog
-
+### v2.2.0 ###
+> #### Updates
+This release aims to turn the LoRaWAN setup into a plug-and-play Docker deployment. To avoid port conflicts, ports 8080, 1883, and 1700 have been remapped to new ports/addresses, which are detailed in Changes.
+> #### Changes
+*Installed Docker to run the containerized stack.
+*Installed iproute2 to inspect active network sockets and ports.
+*Created the pruebas_chirpstack directory and cloned the chirpstack-docker repository from GitHub inside it.
+*Remapped host ports 8080, 1883, and 1700 (UDP) to docker-proxy via the chirpstack-docker container port bindings.
+*Documented the full procedure and CLI commands in Google Drive under plutonUPV/tareas/payload/lora-sx1302.
 ### v2.1.0 ###
 
 > #### Updates
